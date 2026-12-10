@@ -1,0 +1,368 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f8f8f3"><title>WordFlow 词流 · 不背单词，体验单词。</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%232a4538'/%3E%3Cpath d='M7 17q8 15 17 0t17 0M7 25q8 15 17 0t17 0' fill='none' stroke='%23e4f3cf' stroke-width='4'/%3E%3C/svg%3E"><style>*{box-sizing:border-box}html{background:#f8f8f3;color:#252c27;font:15px/1.5 "Segoe UI","Microsoft YaHei",system-ui,sans-serif}body{margin:0}button,select{font:inherit;color:inherit}button{border:0;cursor:pointer;background:none}button:focus-visible,canvas:focus-visible,select:focus-visible{outline:3px solid #7a569a;outline-offset:3px}button{transition:background .15s,transform .15s}button:active{transform:translateY(1px)}svg{vertical-align:middle;flex:none}header{border-bottom:1px solid #dcded3}header>div,main{width:min(1320px,92%);margin:auto}.top{height:76px;display:flex;align-items:center;gap:32px}.brand{display:flex;align-items:center;gap:10px;font:700 27px/1 Georgia;letter-spacing:-1.6px}.mark{width:39px;height:39px;background:#304d39;color:#e9f4d5;border-radius:12px;display:grid;place-items:center}.brand small{font:600 14px system-ui;letter-spacing:1px;padding-left:7px;border-left:1px solid #bec4b8}.nav{display:flex;gap:7px;margin:auto;align-items:center}.nav button,.pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:30px;padding:9px 17px;color:#646d61;font-size:14px}.nav button.on{background:#e6ebdc;color:#324c36;font-weight:650}.round{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid #cbcfc1;background:#ffffff38}.round:hover,.pill:hover,.chip:hover{background:#fff}.tools{display:flex;align-items:center;gap:14px}.count{font:12px ui-monospace,Consolas,monospace;color:#56614e}.count i,.live i{display:inline-block;width:7px;height:7px;background:#759167;border-radius:50%;margin-right:6px}.sectionHead{display:flex;justify-content:space-between;align-items:end;margin:28px 0 18px}.kicker,.micro,.serial{font:600 10px/1.4 ui-monospace,Consolas,monospace;letter-spacing:.15em;text-transform:uppercase}.kicker{color:#697663;display:flex;align-items:center;gap:8px}.kicker:before{content:'';height:1px;width:24px;background:#84947a}h1,h2,h3,p{margin:0}.sectionHead h1{font:600 clamp(26px,3vw,40px)/1.25 Georgia,"Microsoft YaHei",serif;margin-top:6px;letter-spacing:-1.6px}.sectionHead .sub{font-size:14px;color:#73796b;margin-left:12px;letter-spacing:.05em;font-weight:400}.pill,.chip{border:1px solid #cdd2c3}.pill{font-size:13px}.hero{position:relative;isolation:isolate;overflow:hidden;border:1px solid #d9d4e0;border-radius:24px;background-color:var(--wash,#efebf6);background-image:radial-gradient(ellipse at 74% 44%,#ffffff68,transparent 61%),linear-gradient(110deg,#ffffff24,transparent);display:grid;grid-template-columns:40% 60%;padding:clamp(25px,3.5vw,54px);min-height:390px;align-items:center}.hero:after{content:'';position:absolute;inset:0 0 0 40%;z-index:-1;background-image:radial-gradient(#56496526 .7px,transparent .85px);background-size:15px 15px;mask-image:linear-gradient(90deg,transparent,#000 20%,#000 83%,transparent)}.info{position:relative;z-index:1;pointer-events:none}.info button{pointer-events:auto}.tag{display:inline-flex;gap:8px;align-items:center;color:#554368;background:#ffffff69;border:1px solid #ffffffb0;border-radius:18px;font-size:12px;font-weight:600;padding:5px 12px}.tag b{width:7px;height:7px;border-radius:50%;background:#9979b5}.word{font:400 clamp(68px,7.7vw,118px)/1.06 Georgia,"Times New Roman",serif;letter-spacing:-.075em;color:#30253a;margin:13px 0 2px}.word.long{font-size:clamp(39px,5.1vw,75px)}.ipa{display:flex;align-items:center;gap:9px;font:15px Georgia;color:#665c6b}.ipa button{width:29px;height:29px;display:grid;place-items:center;border:1px solid #c8c0d1;border-radius:50%}.meaning{font-weight:600;letter-spacing:.05em;font-size:clamp(21px,2vw,29px);margin:17px 0 5px}.explain{max-width:320px;color:#665e6b;font-size:14px;line-height:1.75}.actions{display:flex;gap:9px;margin-top:22px}.primary{display:inline-flex;justify-content:center;align-items:center;gap:18px;padding:11px 19px;border-radius:24px;background:#304d39;color:white;font-weight:600;font-size:14px}.primary:hover{background:#203f2d}.fav.active{background:#e3edd8;color:#345c37}.fav.active svg{fill:#a6bf92}.art{position:relative;height:100%;min-height:300px;display:grid;place-items:center}.art canvas{width:100%;height:clamp(300px,26vw,397px);touch-action:none;cursor:grab;display:block}.art canvas:active{cursor:grabbing}.spec{position:absolute;right:0;top:-12px;font:10px ui-monospace,monospace;letter-spacing:.1em;color:#786d80;display:flex;align-items:center;gap:9px}.spec:before{content:'';width:21px;height:1px;background:#9c8ea6}.artHint{position:absolute;bottom:-13px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:7px;white-space:nowrap;font-size:12px;color:#594a64;background:#ffffff85;border:1px solid #ffffffa8;border-radius:30px;padding:7px 12px;pointer-events:none}.reset{position:absolute;right:-12px;bottom:-13px;width:30px;height:30px;color:#6c6073;border-color:#cfc6d7}.under{display:flex;align-items:center;justify-content:space-between;padding:11px 3px 14px;border-bottom:1px solid #d9ddd1;color:#697363;font-size:12px}.progress{display:inline-flex;gap:10px;align-items:center}.track{width:72px;height:3px;background:#d5dacd;border-radius:3px}.track i{display:block;height:100%;background:#788a6a}.link{color:#445c44;display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:13px}.relatedHead{display:flex;align-items:end;justify-content:space-between;margin:22px 0 13px}.relatedHead h2{font-size:22px;letter-spacing:-1px}.relatedHead .micro{color:#7a8373;margin-left:9px;font-size:9px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.card{position:relative;overflow:hidden;display:flex;text-align:left;align-items:center;min-height:112px;border-radius:15px;border:1px solid #27282218;background:var(--wash);padding:18px 17px;isolation:isolate}.card .cardText{z-index:1}.card strong{display:block;font:normal 31px Georgia;letter-spacing:-1.6px}.card small{color:#5d6158;font-size:13px}.card canvas{position:absolute;width:54%;height:115%;object-fit:contain;right:0;bottom:-6%;z-index:-1}.card:hover{transform:translateY(-2px)}.card .index{display:block;font:10px ui-monospace,monospace;color:#65715c;margin-bottom:4px}.footer{display:flex;justify-content:space-between;gap:15px;color:#838a7b;margin:21px 0;font-size:11px}.footer span:last-child{font-family:Georgia;font-style:italic}.panel{background:#f0f1e9;border:1px solid #dadfce;border-radius:22px;padding:clamp(18px,3vw,40px)}.labControls,.filters,.choices,.pathlist{display:flex;gap:8px;flex-wrap:wrap}.chip{background:#ffffff5c;border-radius:22px;padding:7px 14px;font-size:13px}.chip.on{background:#405840;color:#fff;border-color:#405840}.fieldTitle{margin:17px 0 8px;color:#626d5e;font-size:13px;font-weight:600}.panel h2{font:normal clamp(30px,4vw,53px) Georgia,serif;letter-spacing:-.04em}.panel .labart{height:clamp(225px,28vw,350px);width:100%;touch-action:none}.panelFoot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:10px}.panel p{color:#62695c}.panel .choices{margin-top:18px}.gallery{margin:18px 0}.gallery .card{min-height:140px}.empty{padding:30px 0}.note{padding:14px 18px;margin-top:13px;border-left:3px solid #91a77d;background:#edf1e5;font-size:14px}.minibar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0;color:#53704e}.memoryword{font:normal clamp(44px,7vw,90px) Georgia;letter-spacing:-.06em}.muted{color:#6f766b;font-size:13px}.pathlist{display:grid;margin:16px 0}.pathlist button{border:1px solid #d7ddce;border-radius:12px;text-align:left;padding:11px 15px}.pathlist small{display:block;color:#687361}.drawerHead{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.drawerHead h2{font-size:24px}dialog{width:min(520px,92vw);max-height:84svh;border:1px solid #d7dacc;border-radius:20px;padding:25px;background:#f9faf4;color:#273229}dialog::backdrop{background:#18221966}#drawerBody p{margin:10px 0}#toast{position:fixed;z-index:8;bottom:24px;left:50%;transform:translate(-50%,10px);opacity:0;transition:.2s;background:#2f4232;color:white;padding:9px 16px;border-radius:20px;pointer-events:none;font-size:13px;text-align:center}#toast.show{opacity:1;transform:translate(-50%,0)}.reviewArt{height:248px;width:100%;touch-action:none}.heroPaths{display:flex;gap:8px;align-items:center}.stats{font-size:14px;color:#687461}
+@media(min-width:1500px){.hero{min-height:450px}}
+@media(max-width:850px){.nav button{padding:8px 10px}.top{gap:12px}.tools .count{display:none}.hero{grid-template-columns:43% 57%;padding:27px}.artHint{font-size:11px}.relatedHead .micro{display:none}.word.long{font-size:42px}}
+@media(max-width:650px){header>div,main{width:92%}.top{height:58px;justify-content:space-between}.mark{height:31px;width:31px;border-radius:9px}.brand{font-size:23px}.brand small{font-size:12px}.tools .count{display:inline}.nav{position:fixed;z-index:5;left:0;right:0;bottom:0;background:#fafbf5f5;backdrop-filter:blur(10px);border-top:1px solid #d9decf;justify-content:space-around;padding:5px 6px max(5px,env(safe-area-inset-bottom));gap:0}.nav button{font-size:11px;min-width:58px;flex-direction:column;gap:2px;padding:4px 10px;border-radius:12px}.nav button svg{width:17px;height:17px}main{padding-bottom:63px}.sectionHead{margin:16px 0 12px}.sectionHead h1{font-size:25px}.sectionHead .sub{display:none}.sectionHead .pill{padding:6px 10px;font-size:12px}.kicker{font-size:9px}.hero{display:flex;flex-direction:column;align-items:stretch;padding:20px 20px 17px;border-radius:18px;min-height:0}.hero:after{inset:25% 0 12%}.info{display:contents}.tag{align-self:flex-start;font-size:10px;padding:3px 8px}.word,.word.long{font-size:clamp(51px,14vw,72px);margin:6px 0 0;line-height:1.02}.word.long{font-size:44px}.ipa{position:absolute;top:22px;right:17px;font-size:12px}.ipa button{height:25px;width:25px}.meaning{font-size:19px;margin:4px 0 0}.explain{font-size:12px;line-height:1.45;margin-top:3px;max-width:95%}.art{order:2;min-height:0;height:clamp(169px,23svh,235px);margin:0 -12px}.art canvas{height:100%}.spec{display:none}.artHint{bottom:0;padding:4px 8px;font-size:10px}.reset{right:5px;bottom:0}.actions{order:3;justify-content:space-between;margin-top:12px}.primary{font-size:13px;padding:8px 14px}.round{width:33px;height:33px}.under{font-size:11px;padding:8px 0}.track{width:34px}.relatedHead{margin:15px 0 8px}.relatedHead h2{font-size:18px}.cards{gap:8px}.card{display:block;min-height:108px;padding:8px 9px}.card strong{font-size:20px;letter-spacing:-.8px}.card small{font-size:10px}.card .index{font-size:8px}.card canvas{width:100%;height:62%;bottom:-7%;right:-10%}.card .cardText{position:relative}.footer{margin:12px 0;font-size:10px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery .card{min-height:125px}.gallery .card canvas{width:80%}.pill{padding:6px 10px}.panel{padding:18px}.panel h2{font-size:31px}.panel .labart,.reviewArt{height:200px}#toast{bottom:74px;width:max-content;max-width:90vw}.heroPaths{gap:1px}.under .link{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+@media(max-width:650px){.hero{touch-action:pan-x}}
+.art .bridge{position:absolute;left:0;top:50%;transform:translateY(-50%);pointer-events:none}
+</style></head><body><header id="header"></header><main id="app"></main><div id="toast" role="status"></div><dialog id="drawer"><div id="drawerBody"></div></dialog><script>
+(()=>{const M={};
+M.content=(()=>{
+const rows=`Elastic|ɪˈlæstɪk|adj.|有弹性的|jelly|拉住软环向旁边拖，然后松手。|受到外力会变形，松手后能恢复原状。|The band is elastic.|这条带子有弹性。|Stretch Compress Bounce
+Expand|ɪkˈspænd|v.|扩大|balloon|向外拖动或双指张开。|占据的空间变大。|Warm air expands.|暖空气会膨胀。|Shrink Inflate Stretch
+Fragile|ˈfrædʒəl|adj.|易碎的|glass|按住玻璃或向右拖，逐渐加力。|相同的力可能击碎玻璃，旁边的金属仍保持完整。|This glass is fragile.|这块玻璃很容易碎。|Rigid Pressure Separate
+Bounce|baʊns|v.|弹跳|ball|提起小球，松手让它落下。|物体碰到表面后又弹起来，反弹高度逐渐降低。|The ball bounces twice.|球弹了两下。|Elastic Balance Slide
+Melt|melt|v.|融化|ice|向右拖动升温，看冰块变成水。|固体受热变为液体。画面为简化过程示意。|The ice melts in the sun.|冰在阳光下融化。|Water Flow Freeze
+Burst|bɜːrst|v.|爆裂|balloon|按住或向右拖，为气球加压。|内部压力增大，超过气球表面能承受的限度时突然破裂。|The balloon burst.|气球爆了。|Scatter Pressure Fragile
+Attract|əˈtrækt|v.|吸引|particles|移动引力源，看粒子向它靠近。|物体之间的作用使它们趋向彼此。|Magnets attract iron.|磁铁吸引铁。|Repel Gather Combine
+Balance|ˈbæləns|v.|使平衡|metal|向左右拖动砝码，让横梁水平。|两边的转动作用相抵，横梁可保持水平。|Balance the two weights.|让两边的砝码平衡。|Rotate Bounce Compromise
+Scarcity|ˈskersəti|n.|稀缺|social|向右拖增加想要座位的人数。|可用座位只有四个，当需要座位的人更多，就会出现稀缺。|Water scarcity affects the town.|缺水影响着这座小镇。|Conflict Accumulate Dilemma
+Compromise|ˈkɑːmprəmaɪz|n.|妥协|social|分别拖动甲、乙的要求，协商使用时长。|两人共用六小时。双方都从四小时让步，且总要求不超过六小时，才达成协议。|They reached a compromise.|他们达成了妥协。|Conflict Balance Dilemma
+Stretch|stretʃ|v.|拉伸|jelly|拖住一端，观察软环沿受力方向变长。|施力使物体沿一个方向变长。|Stretch the rubber band.|把橡皮筋拉长。|Compress Elastic Expand
+Compress|kəmˈpres|v.|压缩|sponge|向下压海绵，看孔隙变扁。|施加压力让物体占用更小的空间。|Compress the sponge.|把海绵压紧。|Bounce Elastic Pressure
+Shrink|ʃrɪŋk|v.|缩小|jelly|向内拖或双指捏合，让软环变小。|整体尺寸减小。|The material shrinks as it cools.|材料冷却时收缩。|Expand Compress Elastic
+Bend|bend|v.|弯曲|paper|上下拖动纸条的一端。|改变物体的弧度，使它不再笔直。|Bend the strip gently.|轻轻弯曲这根条带。|Stretch Rigid Separate
+Rotate|ˈroʊteɪt|v.|旋转|metal|沿左右方向拖动或双指旋转，松开观察惯性。|物体绕轴改变朝向。|Rotate the wheel.|转动轮子。|Bounce Balance Slide
+Float|floʊt|v.|漂浮|liquid|将浮子压进水中，再松手。|物体在浮力作用下停留在水面附近。|Corks float on water.|软木塞浮在水面上。|Sink Flow Balance
+Sink|sɪŋk|v.|下沉|metal|向右拖，给空心浮子增加配重。|配重增大后，浮子能获得的浮力不足以抵消重力，就会下沉。|The weight sinks.|重物沉了下去。|Float Water Pressure
+Slide|slaɪd|v.|滑动|metal|横向推动滑块后松手。|物体保持与表面接触，并沿表面移动。|Slide the block across the table.|把滑块沿桌面推过去。|Rotate Rough Smooth
+Rigid|ˈrɪdʒɪd|adj.|刚硬的|metal|向下施力，对比金属条和纸条。|在相同的轻微外力下，金属条很难弯曲。|The frame is rigid.|框架很坚硬。|Bend Fragile Elastic
+Rough|rʌf|adj.|粗糙的|paper|拖动滑块，感受起伏与阻力。|表面凹凸不平，本场景中滑块容易停下。|The stone feels rough.|这块石头摸起来很粗糙。|Smooth Slide Rigid
+Smooth|smuːð|adj.|光滑的|metal|推动滑块，松手观察滑行距离。|表面平整，本场景中的滑块遇到的阻力较小。|The surface feels smooth.|这个表面摸起来很光滑。|Rough Slide Float
+Freeze|friːz|v.|冻结|ice|向左拖动降温，看水逐渐凝固。|液体冷却到适当条件后变成固体。画面为简化过程示意。|Water freezes into ice.|水凝结成冰。|Ice Melt Water
+Dissolve|dɪˈzɑːlv|v.|溶解|liquid|向下拖，把盐晶放入水中。|盐的成分在水中分散，形成溶液。|Salt dissolves in water.|盐溶于水。|Water Scatter Combine
+Evaporate|ɪˈvæpəreɪt|v.|蒸发|liquid|向右升温，看液面降低。|液体表面的水分子进入空气。小点仅用来示意肉眼看不见的水蒸气。|Water evaporates from the lake.|湖面的水不断蒸发。|Water Freeze Flow
+Repel|rɪˈpel|v.|排斥|particles|把力源移向粒子，观察它们退开。|相互作用使物体远离彼此。|Like poles repel each other.|同名磁极互相排斥。|Attract Separate Scatter
+Separate|ˈsepəreɪt|v.|分离|paper|向外拖动，把相接的两片分开。|原来接触的部分彼此分开。|Separate the two pieces.|把这两片分开。|Attract Combine Scatter
+Combine|kəmˈbaɪn|v.|结合|jelly|向中间拖，使两部分合为整体。|把独立的部分组合起来。|Combine the two parts.|把这两个部分组合起来。|Separate Scatter Gather
+Accumulate|əˈkjuːmjəleɪt|v.|积累|social|持续按住，观察资源逐个增加。|经过连续的小量增加，原有的总量越来越大。|Small savings accumulate.|小额储蓄逐渐积累。|Scarcity Gather Balance
+Conflict|ˈkɑːnflɪkt|n.|冲突|social|拖动使用时段，观察重叠的预约。|两个人想在同一时间独占同一间房，两个目标无法同时实现。|Their schedules are in conflict.|他们的日程有冲突。|Dilemma Compromise Scarcity
+Dilemma|dɪˈlemə|n.|两难困境|social|点选左或右，比较所得和所失。|预算只够买一件：买灯可照明，买毯可保暖，两种需要都很重要。|We face a dilemma.|我们面临两难的选择。|Compromise Conflict Scarcity
+Scatter|ˈskætər|v.|散开|particles|向外拖，把碎片散开。|原来靠近的部分向不同方向分散。|The pieces scatter.|碎片四散。|Gather Separate Burst
+Gather|ˈɡæðər|v.|聚集|particles|向中心拖，把分散的碎片聚拢。|把各处的东西集中到一起。|The particles gather in the center.|粒子聚集在中心。|Combine Scatter Accumulate
+Flow|floʊ|v.|流动|liquid|左右拖动，引导水流的方向。|液体连续地从一处移向另一处。|Water flows downhill.|水往低处流。|Evaporate Water Float
+Inflate|ɪnˈfleɪt|v.|充气|balloon|按住充气，让气球变大。|向物体内充入气体，使它鼓起。|Inflate the balloon.|给气球充气。|Expand Pressure Burst
+Pressure|ˈpreʃər|n.|压力|balloon|向内挤压气球，观察压力指示。|气体对单位面积的表面施加作用。画面展示相对变化。|Air pressure rises inside.|内部气压升高。|Burst Compress Inflate
+Balloon|bəˈluːn|n.|气球|balloon|左右拖动气球，看系绳随动。|用柔软薄膜制成、可以充气的物体。|The balloon is pink.|气球是粉色的。|Inflate Expand Burst
+Ice|aɪs|n.|冰|ice|拖动冰晶，观察它保持固定形状。|水的固态。|Ice is solid water.|冰是固态的水。|Melt Freeze Water
+Water|ˈwɔːtər|n.|水|liquid|点按或拖动水面，激起涟漪。|在这个场景里，水处于液态，能流动。|The cup holds water.|杯子里盛着水。|Flow Freeze Evaporate
+Push|pʊʃ|v.|推|metal|向右拖动推杆，让滑块移动。|施加朝前的力，使物体移动。|Push the block forward.|向前推滑块。|Slide Rotate Bounce`;
+const words=Object.fromEntries(rows.split('\n').map(line=>{let [word,phonetic,pos,meaning,material,hint,explanation,en,zh,related]=line.split('|'),id=word.toLowerCase();return [id,{id,word,senseId:id+'_'+pos.replace('.','')+'_01',phonetic,pos,meaning,material,hint,explanation,example:{en,zh},related:related.toLowerCase().split(' '),interactionType:id,parameters:{damping:id==='elastic'?.81:.86}}]}));
+const paths=[
+ ['气球的变化','balloon inflate expand stretch pressure burst'],['水的变化','ice melt water flow evaporate freeze'],['物体的运动','push slide rotate bounce balance'],['物质的组合','separate attract combine scatter gather'],['社会关系与资源','accumulate scarcity conflict dilemma compromise']
+].map(([title,list])=>({title,ids:list.split(' ')}));
+const sequence=['elastic','stretch','compress','bounce',...Object.keys(words).filter(k=>!['elastic','stretch','compress','bounce'].includes(k))];
+const objects=[
+ ['软环','rubber ring','jelly','stretch compress expand rotate bounce'],
+ ['气球','balloon','balloon','inflate expand burst rotate'],
+ ['金属球','metal ball','metal','bounce rotate slide sink'],
+ ['冰块','ice cube','ice','melt slide rotate float'],
+ ['玻璃珠','glass bead','glass','rotate slide sink'],
+ ['微粒','particles','particles','gather scatter attract repel']
+].map(([zh,en,mat,acts])=>({zh,en,mat,acts:acts.split(' ')}));
+function phrase(obj,id){const verb={burst:'Burst',attract:'Attract',repel:'Repel',sink:'Sink',float:'Float'}[id]||words[id].word;return verb+' the '+obj.en+'.'}
+
+return {words,paths,sequence,objects,phrase};})();
+M.material=(()=>{
+// Parametric fluted glass. Lighting and silhouette are evaluated from the deformed surface.
+const vertex = `
+attribute vec2 uv;
+uniform vec4 pose;
+uniform vec4 shape;
+uniform float aspect,anchor,softness;
+varying vec3 norm, pos;
+const float pi=3.14159265;
+vec3 surface(vec2 a){
+ float u=a.x,v=a.y;
+ float grooves=cos(shape.z*u+1.8*sin(v)+v*2.);
+ float r=0.305+0.032*grooves+0.020*cos(3.*u-v);
+ float R=.64+.06*sin(3.*u+.8);
+ vec3 p=vec3((R+r*cos(v))*cos(u),(R+r*cos(v))*sin(u),r*sin(v));
+ if(shape.x>0.5 && shape.x<1.5) {
+ float lat=(v-pi)*.5; p=vec3(cos(lat)*cos(u),sin(lat)*1.15,cos(lat)*sin(u))*(.76+.018*grooves);
+ } else if(shape.x>1.5){
+ vec3 q=vec3(cos(v*.5-pi*.5)*cos(u),sin(v*.5-pi*.5),cos(v*.5-pi*.5)*sin(u));
+ p=sign(q)*pow(abs(q),vec3(.37+.56*softness))*.68;p.y*=1.-.64*softness;
+ }
+ float cx=cos(shape.y),sx=sin(shape.y);
+ p.yz=mat2(cx,-sx,sx,cx)*p.yz;
+ float cz=cos(-.38+pose.z),sz=sin(-.38+pose.z);
+ p.xy=mat2(cz,-sz,sz,cz)*p.xy;
+ float w=pow(clamp(.54+.48*p.x*anchor,0.,1.),1.4);
+ p.xy+=vec2(pose.x*(w-.34),pose.y*(w-.38));
+ p.y*=1.-min(.35,abs(pose.x)*.2);
+ return p*pose.w;
+}
+void main(){
+ pos=surface(uv);
+ vec3 n=cross(surface(uv+vec2(.003,0.))-pos,surface(uv+vec2(0.,.003))-pos);
+ norm=length(n)<0.000000008?normalize(pos+vec3(0.,0.,.001)):normalize(n);
+ if(shape.x>1.5||shape.x>.5)norm=-norm;
+ gl_Position=vec4(pos.x/aspect*shape.w,pos.y*shape.w,-pos.z*.32,1.);
+}`;
+const fragment=`
+precision mediump float;
+varying vec3 norm,pos;
+uniform vec3 tint;
+uniform float metal;
+void main(){
+ vec3 n=normalize(norm); if(n.z<0.)n=-n;
+ vec3 r=reflect(vec3(0,0,-1),n);
+ float edge=pow(1.-max(n.z,0.),2.);
+ float key=dot(n,normalize(vec3(-.5,.85,.8)))*.5+.5;
+ float strip=exp(-pow((r.y-.58+.24*r.x)/.15,2.))*.79;
+ float soft=exp(-pow((r.x+.62)/.29,2.)-pow((r.y-.14)/.64,2.))*.75;
+ float dark=exp(-pow((r.y+.52)/.22,2.));
+ vec3 c=mix(tint*.31,tint*1.18,key*.7+.20);
+ c=mix(c,tint*.24,dark*.52);
+ c=mix(c,vec3(1.,.985,1.),clamp(strip+soft+edge*.41,0.,.94));
+ c+=.13*vec3(.8,.59,1.)*pow(max(0.,1.-abs(n.x+.3)),5.)*(1.-key);
+ gl_FragColor=vec4(c,1.);
+}`;
+let shared;
+function init(){
+ const canvas=document.createElement('canvas'), gl=canvas.getContext('webgl',{alpha:true,antialias:true,preserveDrawingBuffer:true});
+ if(!gl)return null;
+ const program=gl.createProgram();
+ for(const [type,source] of [[gl.VERTEX_SHADER,vertex],[gl.FRAGMENT_SHADER,fragment]]){
+ const sh=gl.createShader(type);gl.shaderSource(sh,source);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));gl.attachShader(program,sh);}
+ gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));gl.useProgram(program);
+ const verts=[],idx=[],U=160,V=46;for(let i=0;i<=U;i++)for(let j=0;j<=V;j++){verts.push(i/U*Math.PI*2,j/V*Math.PI*2);if(i<U&&j<V){let a=i*(V+1)+j;idx.push(a,a+V+1,a+1,a+1,a+V+1,a+V+2)}}
+ const bind=(target,arr)=>{gl.bindBuffer(target,gl.createBuffer());gl.bufferData(target,arr,gl.STATIC_DRAW)};
+ bind(gl.ARRAY_BUFFER,new Float32Array(verts));let loc=gl.getAttribLocation(program,'uv');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+ bind(gl.ELEMENT_ARRAY_BUFFER,new Uint16Array(idx));gl.enable(gl.DEPTH_TEST);
+ return {canvas,gl,len:idx.length,uniform:n=>gl.getUniformLocation(program,n)};
+}
+const colors={jelly:[.75,.58,.98],glass:[.58,.85,.91],metal:[.70,.74,.73],liquid:[.46,.78,.92],paper:[.94,.76,.50],particles:[.73,.62,.91],ball:[.98,.54,.30],balloon:[.94,.49,.63],sponge:[.97,.79,.39],ice:[.61,.85,.97],social:[.68,.81,.62]};
+function sculpture(ctx,x,y,size,material='jelly',options={}){
+ if(shared===undefined){try{shared=init()}catch{shared=null}}
+ const {dx=0,dy=0,angle=0,scale=1,kind=0,side=1,softness=0,tilt=.82,ribs=32}=options;
+ if(shared&&!shared.gl.isContextLost()){
+ const {canvas,gl,len,uniform}=shared;let w=Math.min(850,Math.ceil(size*1.48)),h=Math.ceil(w*.80);
+ if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;}
+ gl.viewport(0,0,w,h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ gl.uniform4f(uniform('pose'),dx,dy,angle,scale);gl.uniform4f(uniform('shape'),kind,tilt,ribs,.84);gl.uniform1f(uniform('aspect'),w/h);gl.uniform1f(uniform('anchor'),side);gl.uniform1f(uniform('softness'),softness);gl.uniform3fv(uniform('tint'),colors[material]||colors.jelly);
+ gl.drawElements(gl.TRIANGLES,len,gl.UNSIGNED_SHORT,0);ctx.drawImage(canvas,x-size*.65,y-size*.52,size*1.3,size*1.04);return;}
+ // Canvas fallback uses a depth-sorted ribbed tube with per-segment light.
+ const slices=[];for(let i=0;i<112;i++){let u=i*Math.PI/56;
+ let X=Math.cos(u)*size*.29,Y=Math.sin(u)*size*.17,Z=Math.sin(u);
+ let c=Math.cos(angle-.35),s=Math.sin(angle-.35),w=(Math.cos(u)*side+1)*.5;
+ slices.push([X*c-Y*s+dx*w*size*.18,X*s+Y*c-dy*w*size*.18,Z,u]);}
+ ctx.save();ctx.translate(x,y);ctx.scale(scale,scale);for(const [X,Y,Z,u] of slices.sort((a,b)=>a[2]-b[2])){let r=size*(kind?.22:.105)*(1+.09*Math.cos(u*ribs)),g=ctx.createRadialGradient(X-r*.32,Y-r*.5,0,X,Y,r);let rgb=(colors[material]||colors.jelly).map(x=>Math.round(x*225));g.addColorStop(0,'#fff');g.addColorStop(.27,'rgb('+rgb+')');g.addColorStop(1,'rgb('+rgb.map(n=>n*.55)+')');ctx.fillStyle=g;ctx.beginPath();ctx.arc(kind?X*.45:X,kind?Y*.35:Y,r,0,7);ctx.fill()}ctx.restore();
+}
+function shadow(c,x,y,w,h,a=.2){c.save();c.translate(x,y);c.scale(w,h);let g=c.createRadialGradient(0,0,0,0,0,1);g.addColorStop(0,'rgba(65,42,78,'+a+')');g.addColorStop(1,'rgba(65,42,78,0)');c.fillStyle=g;c.fillRect(-1,-1,2,2);c.restore()}
+
+return {colors,sculpture,shadow};})();
+M.glass=(()=>{
+const outline=[[-.26,-.52],[.19,-.54],[.42,-.32],[.48,.15],[.23,.46],[-.19,.50],[-.46,.23],[-.51,-.22]];
+const inner=outline.map(([x,y],i)=>[x*.67+(i%2?.016:-.025),y*.65-.035]);
+const core=[-.085,-.035],tones=['#a3c9d2','#eafaf8','#8bb3bf','#b6d6cf','#88a8b0','#d3d8c7','#a2c4d2','#e3f6ef'];
+function facet(c,pts,i,p,time){const [a,b,d]=pts,cx=(a[0]+b[0]+d[0])/3,cy=(a[1]+b[1]+d[1])/3;
+ const u=p>.74?Math.min(1,time*1.65):0;c.save();c.translate(cx*u*.47+Math.sin(i*5.2)*u*.08,cy*u*.3+u*u*(.25+.12*Math.cos(i)));c.translate(cx,cy);c.rotate(u*Math.sin(i*1.37)*.78);c.translate(-cx,-cy);
+ c.beginPath();c.moveTo(...a);c.lineTo(...b);c.lineTo(...d);c.closePath();let g=c.createLinearGradient(a[0],a[1],b[0]+.012,b[1]+.018);g.addColorStop(0,'#f1ffff');g.addColorStop(.15,tones[i%8]);g.addColorStop(.57,tones[(i+3)%8]);g.addColorStop(.93,i%3?'#dff5f4':'#91adbd');g.addColorStop(1,'#ffffff');c.fillStyle=g;c.fill();c.strokeStyle='rgba(255,255,255,.64)';c.lineWidth=.0045;c.stroke();c.save();c.clip();
+ c.beginPath();c.moveTo(cx-.5,cy+.20);c.bezierCurveTo(cx-.23,cy+.05,cx+.18,cy+.14,cx+.52,cy-.22);c.lineWidth=.024;c.strokeStyle='rgba(255,255,255,.26)';c.stroke();c.restore();c.restore()}
+function glass(c,x,y,s,p,t){c.save();c.translate(x,y);c.scale(s,s);for(let i=0;i<8;i++){let j=(i+1)%8;facet(c,[core,inner[i],inner[j]],i,p,t);facet(c,[inner[i],outline[i],outline[j]],8+i,p,t);facet(c,[inner[i],outline[j],inner[j]],16+i,p,t)}
+ if(p>.13&&p<=.75){let k=Math.min(1,(p-.13)*1.7);for(let i=0;i<7;i++){let a=i*.91+.27,r=.46*k,dx=Math.cos(a),dy=Math.sin(a);c.beginPath();c.moveTo(...core);c.lineTo(core[0]+dx*r*.4+.02,core[1]+dy*r*.4);c.lineTo(core[0]+dx*r*.7-.012,core[1]+dy*r*.68);c.lineTo(core[0]+dx*r,core[1]+dy*r);c.moveTo(core[0]+dx*r*.53,core[1]+dy*r*.53);c.lineTo(core[0]+dx*r*.72+.045,core[1]+dy*r*.70-.035);c.strokeStyle='#526b78';c.lineWidth=.008;c.stroke();c.translate(.002,-.002);c.strokeStyle='#fff';c.lineWidth=.003;c.stroke()}}c.restore()}
+
+return {glass};})();
+M.type=(()=>{
+const kinetic=['expand','shrink','stretch','rotate','scatter','gather','bounce','melt'];
+function drawType(c,id,x,y,size,p,t){c.save();c.translate(x,y);c.font='italic '+size+'px Georgia';c.textBaseline='middle';c.fillStyle='#4f4663';const chars=[...id],widths=chars.map(a=>c.measureText(a).width);let cursor=-widths.reduce((a,b)=>a+b,0)/2;
+chars.forEach((ch,i)=>{const q=i-(chars.length-1)/2;c.save();let k=id==='gather'?1-p:p;c.translate(cursor+widths[i]/2,0);if(id==='expand')c.translate(q*p*size*.18,0);if(id==='shrink')c.scale(1-.65*p,1-.65*p);if(id==='stretch')c.scale(1+.8*p,1-.25*p);if(id==='rotate')c.rotate(p*2);if(['scatter','gather'].includes(id)){c.translate(q*k*size*.36,Math.sin(i*8)*k*size*.42);c.rotate(Math.sin(i)*k*.6)}if(id==='bounce')c.translate(0,-Math.abs(Math.sin(t*7-i*.5))*p*size*.65);if(id==='melt')c.scale(1+.22*p,1-.6*p);c.fillText(ch,-widths[i]/2,0);c.restore();cursor+=widths[i]});c.restore()}
+return {kinetic,drawType};})();
+M.scenes=(()=>{
+const {sculpture,shadow}=M.material;
+const {glass}=M.glass;
+const {drawType,kinetic}=M.type;
+const tau=Math.PI*2;
+const clamp=(v,l,h)=>Math.max(l,Math.min(h,v));
+const dot=(c,x,y,r,col)=>{c.fillStyle=col;c.beginPath();c.arc(x,y,Math.max(.1,r),0,tau);c.fill()};
+const line=(c,pts,col,w)=>{c.beginPath();pts.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.strokeStyle=col;c.lineWidth=w;c.lineJoin='round';c.lineCap='round';c.stroke()};
+function label(c,txt,x,y,size=15){c.font='600 '+size+'px system-ui';c.fillStyle='#49444d';c.textAlign='center';c.fillText(txt,x,y);c.textAlign='left'}
+function water(c,x,y,w,h,t,amp=3){c.beginPath();c.moveTo(x,y+h);for(let i=0;i<=w;i+=3)c.lineTo(x+i,y+Math.sin(i*.045+t*3)*amp);c.lineTo(x+w,y+h);c.closePath();let g=c.createLinearGradient(0,y,0,y+h);g.addColorStop(0,'#a7d8df');g.addColorStop(.1,'#d2eff1');g.addColorStop(1,'#73afbf');c.fillStyle=g;c.fill()}
+function strip(c,x,y,w,b,metal=false){const g=c.createLinearGradient(0,y-18,0,y+34);['#faf7e7',metal?'#aab7b2':'#e8be76','#ffebbc',metal?'#89938f':'#c39961'].forEach((k,i)=>g.addColorStop(i/3,k));c.fillStyle=g;c.beginPath();c.moveTo(x,y);c.bezierCurveTo(x+w*.35,y,x+w*.65,y+b*.18,x+w,y+b);c.lineTo(x+w,y+b+22);c.bezierCurveTo(x+w*.65,y+b*.18+22,x+w*.35,y+22,x,y+22);c.closePath();c.fill();c.strokeStyle='#a9977044';c.stroke()}
+function chip(c,x,y,r,seed,shade='#9178b8'){c.save();c.translate(x,y);c.rotate(seed*1.14);c.fillStyle=shade;c.beginPath();c.moveTo(-r,-r*.5);c.lineTo(r*.6,-r*.85);c.lineTo(r,r*.65);c.lineTo(-r*.3,r);c.closePath();c.fill();line(c,[[-r,-r*.5],[r*.6,-r*.85],[r,r*.65]],'#ffffffa8',1);c.restore()}
+function ball(c,x,y,r,mat){let pal={metal:['#fcfff7','#b3c2ba','#4c625a'],ice:['#fff','#b3dbe7','#6199ac'],ball:['#fff0ce','#f8a161','#a84f2e'],glass:['#efffff','#b5d7d6','#678986'],jelly:['#fff2ff','#c5a9e4','#796294']}[mat]||['#fff0eb','#e9adac','#9c666b'];let g=c.createRadialGradient(x-r*.36,y-r*.49,r*.03,x,y,r);g.addColorStop(0,pal[0]);g.addColorStop(.18,pal[1]);g.addColorStop(.8,pal[2]);g.addColorStop(1,pal[1]);dot(c,x,y,r,g)}
+function cube(c,x,y,w,h,mat){const ice=mat==='ice',a=ice?'#d8eff3':'#c0cbc3',b=ice?'#a5cdd5':'#82978a',d=ice?'#e9fbff':'#e9eae2';for(let [pts,col] of [[[[0,0],[w*.22,-13],[w*1.22,-13],[w,0]],d],[[[w,0],[w*1.22,-13],[w*1.22,h-13],[w,h]],b],[[[0,0],[w,0],[w,h],[0,h]],a]]){c.fillStyle=col;c.beginPath();pts.forEach(([xx,yy],i)=>i?c.lineTo(x+xx,y+yy):c.moveTo(x+xx,y+yy));c.closePath();c.fill();c.strokeStyle='#fff9';c.lineWidth=1;c.stroke()}}
+function social(c,id,s){const p=s.p;if(id==='balance'){let a=(p-.5)*.65;c.save();c.translate(260,157);c.rotate(a);line(c,[[-125,0],[125,0]],'#5f6c60',7);for(let sign of [-1,1]){let x=sign*104;line(c,[[x,0],[x-30,43],[x+30,43],[x,0]],'#6b7669',1.4);ball(c,x,33,13,'metal')}c.restore();line(c,[[230,218],[260,157],[290,218],[230,218]],'#849282',5);label(c,Math.abs(p-.5)<.04?'两侧平衡':'移动配重',260,257);return}
+ if(id==='scarcity'||id==='accumulate'){let n=id==='scarcity'?2+Math.round(p*8):1+Math.floor(p*16);if(id==='scarcity'){for(let i=0;i<4;i++){let x=160+i*65;shadow(c,x,204,27,4,.18);line(c,[[x-12,172],[x-12,197]],'#63745f',4);line(c,[[x+12,172],[x+12,197]],'#63745f',4);strip(c,x-19,157,36,0,true);c.fillStyle='#a7b99b';c.beginPath();c.roundRect(x-19,134,36,22,6);c.fill()}for(let i=0;i<n;i++){let x=160+i%4*65,y=i<4?137:100-Math.floor((i-4)/4)*36;ball(c,x,y-15,9,i<4?'metal':'ball');c.beginPath();c.moveTo(x-13,y+9);c.quadraticCurveTo(x-15,y-9,x,y-8);c.quadraticCurveTo(x+15,y-9,x+13,y+9);c.closePath();c.fillStyle=i<4?'#677d68':'#c98252';c.fill()}label(c,'可用 4 席  /  需要 '+n+' 席',260,242)}else{for(let i=0;i<n;i++){let x=125+i%8*39,y=175-Math.floor(i/8)*36;ball(c,x,y,14,'metal')}label(c,'已积累 '+n+' 份资源',260,235)}return}
+ if(id==='dilemma'){for(let i=0;i<2;i++){let x=160+i*200;c.fillStyle=(s.choice===i?'#e0ead6':'#f5f1e7');c.beginPath();c.roundRect(x-76,95,152,107,15);c.fill();label(c,i?'一条毛毯':'一盏灯',x,142,22);label(c,i?'获得保暖':'获得照明',x,177,14)}label(c,['选灯：今晚仍会冷','选毯：今晚没有灯光'][s.choice]||'预算只够买一件',260,250);return}
+ const A=id==='compromise'?Math.round(4-s.a*2):4,B=id==='compromise'?Math.round(4-s.b*2):4;let shift=id==='conflict'?60+p*190:0;
+ for(let i=0;i<2;i++){let y=106+i*69;label(c,i?'乙':'甲',75,y+17);c.fillStyle='#e8e7dc';c.fillRect(110,y,300,20);let end=i?410:110,len=(i?B:A)*50;let x=i?end-len:110;if(i&&id==='conflict'){x=110+shift;len=Math.min(410-x,160)}c.fillStyle=i?'#bd9ab1':'#92aa80';c.fillRect(x,y,len,20);dot(c,i?x:x+len,y+10,12,i?'#9c778f':'#6f895f');label(c,id==='conflict'?'预约':(i?B:A)+'h',448,y+16)}
+ label(c,id==='compromise'?(A<4&&B<4&&A+B<=6?'双方让步，达成协议':'共用 6 小时 · 分别拖动两行'):(shift<200?'时段重叠，目标冲突':'时段已错开'),260,248);
+}
+function paint(c,id,s,mat,preview=false){
+ const p=s.p,t=s.time,x=260,y=151;
+ if(['balance','scarcity','accumulate','compromise','conflict','dilemma'].includes(id)){social(c,id,s);return}
+ if(['elastic','stretch','expand','shrink','rotate','balloon','inflate','burst','pressure','compress','ice','melt','freeze'].includes(id)){
+ let balloon=mat==='balloon',block=['ice','sponge'].includes(mat),melt=id==='melt'?p:id==='freeze'?1-p:0;
+ let size=preview?320:block?308:383;
+ if(id==='compress'){c.save();c.translate(0,50*p);c.scale(1+p*.12,1-p*.36)}
+ if(melt){c.save();c.translate(x,219);c.scale(1,.19);let g=c.createRadialGradient(0,0,0,0,0,112);g.addColorStop(0,'#abd2da');g.addColorStop(1,'#d9f3f3');dot(c,0,0,10+100*melt,g);c.restore()}
+ let scale=id==='expand'?.68+.39*p:id==='shrink'?1-.55*p:balloon?.70+.31*p:1;
+ if(block)scale*=1-.82*melt;
+ let xx=x+(id==='ice'||id==='balloon'?s.dx*65:0),yy=y+(melt*68)+(id==='balloon'?-s.dy*30:0);
+ if(id==='stretch')scale*=.85;
+ shadow(c,x+9,239+4*p,139*scale,17,.20);
+ if(id==='burst'&&s.broken){for(let i=0;i<28;i++){let a=i*2.4,k=clamp(s.elapsed*2.3,0,1.4);chip(c,x+Math.cos(a)*(38+95*k),y+Math.sin(a)*(45+80*k)+42*k*k,4+i%5,i+k,'#ca8198')}label(c,'气球爆裂',260,269);return}
+ if(balloon){c.beginPath();c.moveTo(xx,yy+scale*83);c.bezierCurveTo(xx+13,yy+120,xx-17,yy+123,xx-6,yy+143);c.strokeStyle='#a28b93';c.lineWidth=1.4;c.stroke()}
+ sculpture(c,xx,yy,size,mat,{softness:melt,side:s.side??1,kind:block?2:balloon||['ball','glass'].includes(mat)?1:0,scale,angle:id==='rotate'?s.angle:0,dx:['elastic','stretch','pressure'].includes(id)?s.dx*.92:0,dy:['elastic','stretch'].includes(id)?s.dy*.82:0,tilt:balloon?.16:block?.40:.87,ribs:block?14:32});
+ if(id==='compress'){for(let i=0;i<16;i++){let a=i*2.4;dot(c,xx+Math.cos(a)*(25+i%4*11),yy+Math.sin(a)*(16+i%3*10),2+i%3,'#aa824d99')}c.restore()}
+ if(mat==='ice'&&melt<.82){c.save();c.globalAlpha=(1-melt)*.65;for(let i=0;i<13;i++){let bx=xx+(Math.sin(i*6.94)*31+Math.cos(i)*8)*scale,by=yy+Math.sin(i*2.1)*28*scale,br=(1.7+i%3)*scale;c.beginPath();c.arc(bx,by,br,0,tau);c.strokeStyle='#f4ffff';c.lineWidth=.9;c.stroke();dot(c,bx-br*.32,by-br*.38,.65,'#ffffff')}c.restore()}if(['melt','freeze','pressure'].includes(id)&&!preview)label(c,id==='pressure'?'相对压力 '+Math.round(100*p)+'%':'相变示意 · '+(id==='melt'?'升温':'降温'),id==='melt'?385:260,id==='melt'?231:275,12);
+ }else if(id==='fragile'){shadow(c,244,233,108,15);glass(c,225,145,194,p,s.elapsed);ball(c,386,192,28,'metal');label(c,'金属对照',386,245,12)}
+ else if(id==='bounce'){shadow(c,260,238,59-s.height*.13,9);ball(c,260,205-s.height,34,mat);line(c,[[142,240],[378,240]],'#91889970',1.2)}
+ else if(['push','slide','rough','smooth'].includes(id)){let rough=id==='rough',xx=164+s.slide;let yy=193+(rough?Math.sin(xx*.14)*4:0);line(c,Array.from({length:90},(_,i)=>[50+i*4.7,200+(rough?Math.sin(i*4)*4:0)]),'#a5a699',rough?3:2);if(['glass','ball'].includes(mat))ball(c,xx,yy-19,24,mat);else cube(c,xx-20,yy-43,57,43,mat);if(id==='push')line(c,[[xx-95,yy-17],[xx-24,yy-17]],'#aa8768',8)}
+ else if(['float','sink','water','flow','evaporate','dissolve'].includes(id)){let level=171+(id==='evaporate'?p*49:0);
+ water(c,66,level,388,248-level,t,id==='flow'?9:2.8);if(id==='sink'||id==='float'){let yy=id==='sink'?153+65*p:154-s.dy*65;ball(c,260,yy,27,mat==='liquid'?'ball':mat);water(c,66,level+3,388,5,t,2)}if(id==='water'){for(let i=1;i<=4;i++){c.beginPath();c.ellipse(260+s.dx*100,level+13,(i*11+6)*(1+p),i*2.2,0,0,tau);c.strokeStyle='#eefcfcaa';c.stroke()}}if(id==='flow'){for(let i=0;i<6;i++){let xx=75+(i*65+t*(40+70*p))%364;line(c,[[xx,188+i%3*12],[xx+18,188+i%3*12]],'#fff9',2)}}if(id==='evaporate'||id==='dissolve')for(let i=0;i<45;i++){let a=i*2.4;if(id==='evaporate'){if(i<p*45)dot(c,85+(i*73)%340,level-(t*24+i*11)%110,2,'#739ba9')}else dot(c,260+Math.cos(a)*(8+p*160),110+p*97+Math.sin(a)*(8+p*22),3,'#edf9ff')}}
+ else if(id==='bend'||id==='rigid'){strip(c,110,146,276,s.dy*-88);if(id==='rigid'){strip(c,110,99,276,0,true);label(c,'金属条与纸条',260,256)}}
+ else if(id==='separate'||id==='combine'){let spread=(id==='separate'?p:1-p)*102;for(const sign of [-1,1]){c.save();c.translate(260+sign*(32+spread),151);c.rotate(sign*spread*.002);cube(c,-31,-36,57,70,mat);c.restore()}}
+ else {let forceX=260+s.dx*136,forceY=151-s.dy*92;for(let i=0;i<74;i++){let a=i*2.39996,r=Math.sqrt(i)*13,xx=260+Math.cos(a)*r,yy=151+Math.sin(a)*r*.79;let k=id==='scatter'?.18+p*1.1:id==='gather'?1.1-p*.99:1;
+ xx=260+(xx-260)*k;yy=151+(yy-151)*k;
+ if(id==='attract'||id==='repel'){let dx=forceX-xx,dy=forceY-yy,d=Math.hypot(dx,dy)||1,k=(id==='attract'?1:-1)*Math.min(.72,56/d)*(.35+p*.65);xx+=dx*k;yy+=dy*k}chip(c,xx,yy,2.4+i%4,i,mat==='balloon'?'#d691a4':['#886e9c','#af9bc7','#c6b7d0'][i%3])}if(['attract','repel'].includes(id))ball(c,forceX,forceY,14,'metal')}
+ if(kinetic.includes(id)&&!preview)drawType(c,id,260,271,25,p,t);
+}
+
+return {paint};})();
+M.engine=(()=>{
+const {paint}=M.scenes;
+const {words}=M.content;
+const clip=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+function initial(id){return {p:id==='balance'?.18:0,dx:0,dy:0,side:1,angle:0,height:0,slide:0,a:0,b:0,choice:-1,elapsed:0,broken:false,time:0}}
+function thumbnail(canvas,id,mat){let c=canvas.getContext('2d');canvas.width=260;canvas.height=153;c.scale(.50,.50);paint(c,id,initial(id),mat||words[id].material,true)}
+function mount(canvas,id,material,onAct=()=>{},onFeedback=()=>{}){
+ const c=canvas.getContext('2d'),state=initial(id),points=new Map(),clamp1=v=>clip(v,-1,1);let disposed=false,maxStretch=0,everHeight=0;let raf,last=0,active=false,base,origin,dist,theta,dx=0,dy=0,vx=0,vy=0,fall=0,spin=0,drift=0,prevX=0,hold=0,acted=false,quality=1.6,frames=[],touchTime=0;
+ const control=()=>{if(!acted){acted=true;onAct()}},scaled=e=>{const r=canvas.getBoundingClientRect(),k=Math.min(r.width/520,r.height/306);return {x:(e.clientX-r.left-(r.width-520*k)/2)/k,y:(e.clientY-r.top-(r.height-306*k)/2)/k}};
+ function resize(){const w=canvas.clientWidth||520,h=canvas.clientHeight||306,r=Math.min(devicePixelRatio||1,quality);canvas.width=Math.ceil(w*r);canvas.height=Math.ceil(h*r);wake()}
+ function render(){c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,canvas.width,canvas.height);const k=Math.min(canvas.width/520,canvas.height/306);c.setTransform(k,0,0,k,(canvas.width-k*520)/2,(canvas.height-k*306)/2);paint(c,id,state,material);canvas.dataset.value=state.p.toFixed(3);canvas.dataset.action=String(acted)}
+ function wake(){if(!disposed&&!raf)raf=requestAnimationFrame(frame)}
+ function frame(now){raf=0;const dt=clip((now-last)/1000,.001,.035),n=dt*60;last=now;state.time+=dt;
+ if(active){hold+=dt;if(['burst','fragile','inflate','accumulate'].includes(id)){state.p=clip(Math.max(state.p,base.p+hold*.42));if(state.p>.12)control()}}
+ if(['elastic','stretch','float','pressure','bend','rigid','attract','repel','balloon','ice'].includes(id)){
+ const damping=Math.pow(words[id].parameters.damping,n);vx=(vx+(dx-state.dx)*.13*n)*damping;vy=(vy+(dy-state.dy)*.13*n)*damping;state.dx+=vx*n;state.dy+=vy*n}
+ if(!active&&id==='bounce'&&(state.height>.01||Math.abs(fall)>.1)){fall-=dt*680;state.height+=fall*dt;if(state.height<0){state.height=0;fall=Math.abs(fall)*.62;if(fall<18)fall=0}state.p=state.height/145}
+ if(!active&&id==='rotate'){state.angle+=spin*n;spin*=Math.pow(.95,n)}
+ if(!active&&['slide','rough','smooth','push'].includes(id)){state.slide=clip(state.slide+drift*n,-90,195);drift*=Math.pow(id==='rough'?.66:id==='smooth'?.976:.90,n)}
+ if(['burst','fragile'].includes(id)&&state.p>=(id==='burst'?.96:.75)){if(!state.broken){state.broken=true;onFeedback();control()}state.elapsed+=dt}
+ maxStretch=Math.max(maxStretch,Math.abs(state.dx),Math.abs(state.dy));everHeight=Math.max(everHeight,state.height);render();if(active){frames.push(dt);if(frames.length===35&&frames.reduce((a,b)=>a+b)/35>.029&&quality>1){quality=1;resize()}if(frames.length>35)frames=[]}
+ if(active||now-touchTime<1800||Math.abs(vx)+Math.abs(vy)+Math.abs(spin)+Math.abs(drift)>.006||id==='bounce'&&(state.height>.01||Math.abs(fall)>.1)||state.broken&&state.elapsed<.85)wake()}
+ function apply(x,y){const ex=x-origin.x,ey=y-origin.y,travel=Math.hypot(ex,ey);dx=clamp1(base.dx+ex/118);dy=clamp1(base.dy-ey/100);if(travel>6)control();
+ const outward=(origin.x>=260?1:-1)*ex/115;
+ switch(id){case 'expand':case 'separate':case 'scatter':state.p=clip(base.p+outward);break;
+ case 'gather':case 'combine':case 'shrink':state.p=clip(base.p-outward);break;
+ case 'compress':case 'dissolve':state.p=clip(base.p+ey/108);break;
+ case 'freeze':state.p=clip(base.p-ex/120);break;
+ case 'bounce':state.height=clip(base.height-ey,0,150);fall=0;state.p=state.height/150;break;
+ case 'rotate':state.angle=base.angle+ex/70;spin=clip((x-prevX)/80,-.18,.18);state.p=clip(Math.abs(state.angle)/3);break;
+ case 'rough':case 'smooth':case 'slide':case 'push':state.slide=clip(base.slide+ex*(id==='rough'?.67:1),-90,195);drift=clip((x-prevX)*.53,-12,12);state.p=clip(Math.abs(state.slide)/190);break;
+ case 'compromise':state[origin.y<153?'a':'b']=clip(base[origin.y<153?'a':'b']+(origin.y<153?-ex:ex)/97);break;
+ case 'pressure':state.p=clip(base.p+Math.abs(ex)/120);break;
+ case 'balance':case 'melt':case 'sink':case 'scarcity':case 'conflict':state.p=clip(base.p+ex/150);break;
+ default:state.p=clip(base.p+travel/135)}
+ prevX=x;wake()}
+ function down(e){e.preventDefault();canvas.focus({preventScroll:true});canvas.setPointerCapture(e.pointerId);const pt=scaled(e);points.set(e.pointerId,pt);active=true;hold=0;touchTime=performance.now();if(points.size===1){origin=pt;state.side=pt.x<260?-1:1;base={...state};prevX=pt.x;if(id==='dilemma'){state.choice=pt.x<260?0:1;control()}if(id==='water'){dx=(pt.x-260)/136;state.dx=dx;state.p=.5;control()}}else{let [a,b]=points.values();dist=Math.hypot(a.x-b.x,a.y-b.y);theta=Math.atan2(a.y-b.y,a.x-b.x);base={...state}}wake()}
+ function move(e){if(!points.has(e.pointerId))return;let pt=scaled(e);points.set(e.pointerId,pt);if(points.size===2){let [a,b]=points.values(),delta=Math.hypot(a.x-b.x,a.y-b.y)-dist;if(id==='stretch'||id==='elastic'){state.side=1;dx=clamp1(base.dx+delta/105);state.p=clip(Math.abs(dx))}else if(id==='rotate'){state.angle=base.angle+Math.atan2(a.y-b.y,a.x-b.x)-theta;state.p=clip(Math.abs(state.angle)/3)}else state.p=clip(base.p+delta*(id==='shrink'||id==='compress'?-1:1)/100);if(Math.abs(delta)>4||Math.abs(state.angle-base.angle)>.1)control();wake()}else apply(pt.x,pt.y)}
+ function up(e){points.delete(e.pointerId);if(points.size){origin=[...points.values()][0];base={...state};prevX=origin.x;return}active=false;touchTime=performance.now();if(['elastic','float','pressure'].includes(id)){dx=dy=0}wake()}
+ function key(e){if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown',' '].includes(e.key))return;e.preventDefault();e.stopPropagation();let sign=['ArrowLeft','ArrowUp'].includes(e.key)?-1:1;control();if(id==='dilemma')state.choice=sign<0?0:1;else if(id==='compromise')state[sign<0?'a':'b']=clip(state[sign<0?'a':'b']+.5);else if(id==='bounce'){state.height=120;fall=0}else{state.p=clip(state.p+(e.key===' '?.22:sign*.18));dx=dy=sign*.82;state.angle+=sign*.5;state.slide=clip(state.slide+sign*20,-90,195);if(id==='elastic'){setTimeout(()=>{dx=dy=0;wake()},160)}}touchTime=performance.now();wake()}
+ canvas.onpointerdown=down;canvas.onpointermove=move;canvas.onpointerup=canvas.onpointercancel=up;canvas.onkeydown=key;
+ const ro=new ResizeObserver(resize);ro.observe(canvas);resize();
+ return {state,get maxStretch(){return maxStretch},get everHeight(){return everHeight},reset(){Object.assign(state,initial(id));maxStretch=everHeight=dx=dy=vx=vy=fall=spin=drift=0;active=acted=false;points.clear();wake()},dispose(){disposed=true;ro.disconnect();cancelAnimationFrame(raf);canvas.onpointerdown=canvas.onpointermove=canvas.onpointerup=canvas.onpointercancel=canvas.onkeydown=null}};
+}
+
+return {initial,thumbnail,mount};})();
+M.store=(()=>{
+const KEY='wordflow.atlas.v1',intervals=[600000,86400000,259200000,604800000];
+let data;try{data=JSON.parse(localStorage.getItem(KEY))||{}}catch{data={}}
+data.records||={};data.paths||={};data.settings||={sound:false,haptic:false};
+function save(){try{localStorage.setItem(KEY,JSON.stringify(data))}catch{data.sessionOnly=true}}
+function discover(w){let r=data.records[w.id],now=Date.now();if(!r)r=data.records[w.id]={id:w.id,senseId:w.senseId,first:now,last:now,views:0,valid:0,stage:0,state:'已发现',due:now+intervals[0],results:[],favorite:false};r.last=now;r.views++;save();return r}
+function act(id){let r=data.records[id];if(r&&r.state==='已发现'){r.state='学习中';save()}}
+function recall(id,ok,mode){let r=data.records[id];if(!r)return;let now=Date.now(),due=now>=r.due;r.results.push({at:now,ok,mode,due});if(r.results.length>80)r.results.shift();if(!ok){r.stage=0;r.due=now+intervals[0];r.state='学习中'}else if(due){r.valid++;r.stage=Math.min(3,r.stage+1);r.state=r.stage>=3?'稳定掌握':'初步掌握';r.due=now+intervals[r.stage]}else if(r.state==='已发现')r.state='学习中';save()}
+function toggle(id){const r=data.records[id];r.favorite=!r.favorite;save();return r.favorite}
+
+return {save,discover,act,recall,toggle,data};})();
+M.audio=(()=>{
+const {data}=M.store;let ac,utter;
+function feedback(){if(data.settings.haptic)try{navigator.vibrate?.(15)}catch{}if(!data.settings.sound||window.speechSynthesis?.speaking)return;try{ac??=new AudioContext();ac.resume().catch(()=>{});let o=ac.createOscillator(),g=ac.createGain();o.frequency.setValueAtTime(340,ac.currentTime);o.frequency.exponentialRampToValueAtTime(155,ac.currentTime+.09);g.gain.value=.028;g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+.12);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+.13)}catch{}}
+function speak(w,notify){if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){notify('当前浏览器没有语音服务，可参考单词旁的音标。');return}speechSynthesis.cancel();utter=new SpeechSynthesisUtterance(w.word);utter.lang='en-US';utter.rate=.82;const voice=speechSynthesis.getVoices().find(v=>v.lang==='en-US');if(voice)utter.voice=voice;utter.onerror=e=>{if(!['interrupted','canceled'].includes(e.error))notify('英语语音暂不可用，请参考 /'+w.phonetic+'/。')};speechSynthesis.speak(utter)}
+
+return {feedback,speak};})();
+M.icons=(()=>{
+const paths={wave:'M2 8c4-7 7 7 12 0s6-3 8-2M2 13c4-7 7 7 12 0s6-3 8-2M2 18c4-7 7 7 12 0s6-3 8-2',explore:'M12 2 4 11l8 11 8-11z M12 7l-3 5 3 4 3-4z',lab:'M9 3h6m-5 0v6L4 19q-.5 2 2 2h12q2 0 1-2l-6-10V3 M7 15h10',memory:'M3 6q5-2 9 1 4-3 9-1v13q-5-2-9 1-4-3-9-1z M12 7v13',collection:'M5 3h14v18l-7-5-7 5z',arrow:'M4 12h15m-6-6 6 6-6 6',back:'M20 12H5m6-6-6 6 6 6',diag:'M6 18 18 6M8 6h10v10',sound:'M3 10h4l5-4v12l-5-4H3z M15 9q3 3 0 6m3-9q6 6 0 12',reset:'M5 9a8 8 0 1 1 0 7 M5 4v5h5',hand:'M8 13V6a1.5 1.5 0 0 1 3 0v6-8a1.5 1.5 0 0 1 3 0v8-6a1.5 1.5 0 0 1 3 0v7-4a1.5 1.5 0 0 1 3 0v7q0 5-5 5h-3q-2 0-4-3l-4-5q0-3 3-1l2 2',settings:'M3 7h9m4 0h5M3 17h3m4 0h11 M16 7a2 2 0 1 1-4 0 2 2 0 1 1 4 0M10 17a2 2 0 1 1-4 0 2 2 0 1 1 4 0',path:'M5 18c-3-9 14-3 13-12M5 21a3 3 0 1 0 0-6 3 3 0 1 0 0 6M18 8a3 3 0 1 0 0-6 3 3 0 1 0 0 6',check:'m4 12 5 5L20 6',close:'m5 5 14 14M19 5 5 19',layers:'m3 9 9-6 9 6-9 6z M3 13l9 6 9-6',eye:'M2 12q10-15 20 0-10 15-20 0z M15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0',star:'m12 2 2.8 7.2L22 12l-7.2 2.8L12 22l-2.8-7.2L2 12l7.2-2.8z'};
+const icon=(id,s=18)=>'<svg aria-hidden="true" viewBox="0 0 24 24" width="'+s+'" height="'+s+'" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[id]+'"/></svg>';
+
+return {icon};})();
+M.app=(()=>{
+const {words,sequence,paths,objects,phrase}=M.content;
+const {mount,thumbnail,initial}=M.engine;
+const {paint}=M.scenes;
+const {data,save,discover,act,toggle,recall}=M.store;
+const {icon}=M.icons;
+const {speak,feedback}=M.audio;
+const $=s=>document.querySelector(s),app=$('#app'),dlg=$('#drawer'),total=Object.keys(words).length;
+let tab='explore',id='elastic',path=null,engine,history=[],labObj=0,labId='stretch',filter='all',timer,review=null,reviewIndex=0,reviewAnim=0,visits=0,carry=null;
+const washes={jelly:'#eee8f5',glass:'#e5efec',metal:'#e5eae4',liquid:'#e3eef1',ice:'#e1eef3',sponge:'#f4edda',ball:'#f4e7db',balloon:'#f4e5e9',particles:'#eae6f2',paper:'#f1ebdd',social:'#eaf0df'};
+const cats=[['形态变化','expand shrink stretch compress bend'],['物理运动','rotate bounce float sink slide push'],['材质属性','elastic fragile rigid rough smooth'],['状态变化','melt freeze dissolve evaporate burst'],['空间关系','attract repel separate combine balance scatter gather'],['资源与选择','accumulate scarcity conflict compromise dilemma']];
+const category=k=>cats.find(x=>x[1].split(' ').includes(k))?.[0]||'关联概念';
+const tag=(i)=>String(sequence.indexOf(i)+1).padStart(2,'0'),btn=(cmd,label,cls='',ic='')=>'<button class="'+cls+'" data-cmd="'+cmd+'">'+(ic?icon(ic):'')+label+'</button>',circle=(cmd,label,ic,cls='')=>'<button class="round '+cls+'" data-cmd="'+cmd+'" title="'+label+'" aria-label="'+label+'">'+icon(ic)+'</button>';
+const head=(en,zh,side='')=>'<div class="sectionHead"><div><div class="kicker">'+en+'</div><h1>'+zh+'</h1></div>'+side+'</div>';
+const count=()=>Object.keys(data.records).length;
+function toast(m){const e=$('#toast');e.textContent=m;e.className='show';clearTimeout(timer);timer=setTimeout(()=>e.className='',2750)}
+function modal(title,html){$('#drawerBody').innerHTML='<div class="drawerHead"><h2>'+title+'</h2>'+circle('close','关闭','close')+'</div>'+html;if(!dlg.open)dlg.showModal()}
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+function header(){const tabs=[['explore','探索'],['lab','词义实验室'],['memory','记忆'],['collection','收藏']];$('#header').innerHTML='<div class="top"><button class="brand" data-cmd="tab:explore" aria-label="WordFlow 词流首页"><span class="mark">'+icon('wave',28)+'</span>WordFlow<small>词流</small></button><nav class="nav" aria-label="主要导航">'+tabs.map(([k,v])=>btn('tab:'+k,v,tab===k?'on':'',k)).join('')+'</nav><div class="tools"><span class="count"><i></i>'+count()+' 已发现</span>'+circle('settings','体验设置','settings')+'</div></div>'}
+function clean(){engine?.dispose();engine=null;cancelAnimationFrame(reviewAnim)}
+function cards(ids,gallery=false){return '<div class="cards '+(gallery?'gallery':'')+'">'+ids.map(k=>{const w=words[k],r=data.records[k];return '<button class="card" data-cmd="word:'+k+'" style="--wash:'+washes[w.material]+'"><span class="cardText"><span class="index">'+(gallery?(r.favorite?'★ ':'')+r.state:'NO. '+tag(k))+'</span><strong>'+w.word+'</strong><small>'+w.meaning+'</small></span><canvas aria-hidden="true" data-thumb="'+k+'"></canvas></button>'}).join('')+'</div>'}
+function thumbs(){document.querySelectorAll('[data-thumb]').forEach(el=>thumbnail(el,el.dataset.thumb))}
+function nextId(){if(path!==null){const list=paths[path].ids;return list[list.indexOf(id)+1]||null}return sequence[(sequence.indexOf(id)+1)%total]}
+function showWord(k,keep=false){if(!words[k])return;const oldCanvas=$('#stage');let snapshot=null;if(oldCanvas&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&(keep||words[id].related.includes(k))){snapshot=document.createElement('canvas');snapshot.width=oldCanvas.width;snapshot.height=oldCanvas.height;snapshot.getContext('2d').drawImage(oldCanvas,0,0);snapshot.className='bridge';snapshot.setAttribute('aria-hidden','true')}clean();if(dlg.open)dlg.close();if(id!==k)history.push(id);if(!keep){path=null;carry=id==='burst'&&k==='scatter'||id==='scatter'&&k==='gather'&&carry==='balloon'?'balloon':null}id=k;tab='explore';discover(words[id]);visits++;if(path!==null){data.paths[path]??=[];if(!data.paths[path].includes(k))data.paths[path].push(k);save()}render();if(snapshot){const art=app.querySelector('.art');art.append(snapshot);const fade=snapshot.animate([{opacity:.82},{opacity:0}],{duration:245,easing:'ease-out'});fade.onfinish=()=>snapshot.remove()}window.scrollTo(0,0)}
+function renderExplore(){let w=words[id],r=data.records[id],next=nextId(),order=sequence.indexOf(id)+1,related=w.related;
+ const contextNote=path===1&&id==='freeze'?' · 换一份液态水，降温观察冻结':'';const pathbar=path!==null?'<div class="minibar">'+icon('path')+paths[path].title+' · '+(paths[path].ids.indexOf(id)+1)+' / '+paths[path].ids.length+contextNote+btn('exitpath','退出路径','chip')+'</div>':'';
+ const pv=path!==null?paths[path].ids.indexOf(id)+1:count(),pt=path!==null?paths[path].ids.length:total;
+ app.innerHTML=head('THE WORD ATLAS','单词探索<span class="sub">不背单词，体验单词。</span>',btn('paths','探索路径','pill','path'))+pathbar+
+ '<section class="hero" style="--wash:'+washes[w.material]+'"><div class="info"><span class="tag"><b></b>'+category(id)+'</span><h2 class="word '+(w.word.length>8?'long':'')+'">'+w.word+'</h2><div class="ipa">/'+w.phonetic+'/ '+circle('speak','播放英语发音','sound')+'</div><div class="meaning">'+w.meaning+'</div><p class="explain">'+w.explanation+'</p><div class="actions">'+btn('next',(next?'下一个单词':'完成路径')+icon('arrow',16),'primary')+circle('fav',r.favorite?'取消收藏':'收藏单词','collection','fav '+(r.favorite?'active':''))+'</div></div>'+
+ '<div class="art"><div class="spec">INTERACTIVE STUDY &nbsp; / &nbsp; '+String(order).padStart(3,'0')+'</div><canvas id="stage" tabindex="0" aria-label="'+w.word+' 交互区域。'+w.hint+' 也可用方向键或空格。"></canvas><div class="artHint">'+icon('hand',15)+w.hint+'</div>'+circle('reset','重新体验','reset','reset')+'</div></section>'+
+ '<div class="under"><span class="progress"><span class="track"><i style="width:'+pv/pt*100+'%"></i></span>'+pv+' / '+pt+' '+(path!==null?'路径进度':'已发现')+'</span><div class="heroPaths">'+btn('back','上一个','link','back')+btn('detail','释义与例句','link','memory')+'</div></div>'+
+ '<div class="relatedHead"><h2>关联探索<span class="micro">RELATED WORDS</span></h2>'+btn('index','全部词汇 '+icon('diag',14),'link')+'</div>'+cards(related)+
+ (visits%6===0&&Object.values(data.records).some(r=>r.due<=Date.now())?'<div class="note">'+btn('tab:memory','有词汇到期了，试试主动回忆 →','link')+'</div>':'')+
+ '<div class="footer"><span>WordFlow 词流</span><span>A tactile word atlas.</span></div>';
+ let material=carry||w.material;engine=mount($('#stage'),id,material,()=>{act(id);feedback()},feedback);thumbs()}
+function pathDone(){let p=paths[path],complete=p.ids.every(i=>data.paths[path]?.includes(i));modal(complete?'路径探索完成':'已到达路径末尾','<p>'+p.title+'</p><p>'+p.ids.map(i=>words[i].word+'（'+words[i].meaning+'）').join(' → ')+'</p>'+btn('exitpath','返回自由探索','primary'))}
+function next(){let k=nextId();if(!k)return pathDone();if(path===0)carry='balloon';else if(path===2&&['push','slide','rotate','bounce'].includes(k))carry='metal';else carry=null;showWord(k,true);if(path===1&&k==='freeze')toast('切换到另一份液态水，观察冷却后的变化。')}
+function renderLab(){let o=objects[labObj];app.innerHTML=head('SEMANTIC LAB','词义实验室','<span class="stats">6 种物体 · 24 种组合</span>')+'<section class="panel"><h2>'+phrase(o,labId)+'</h2><p>'+words[labId].meaning+' · '+o.zh+'</p><canvas tabindex="0" aria-label="组合实验画布" class="labart"></canvas><div class="panelFoot"><span>'+icon('hand')+' '+labHint(labId,o)+'</span>'+circle('reset','重置实验','reset')+'</div></section><div class="fieldTitle">选择物体</div><div class="labControls">'+objects.map((o,i)=>btn('obj:'+i,o.zh,'chip '+(i===labObj?'on':''))).join('')+'</div><div class="fieldTitle">这个物体可以怎样变化？</div><div class="labControls">'+o.acts.map(k=>btn('action:'+k,words[k].word+' · '+words[k].meaning,'chip '+(k===labId?'on':''))).join('')+'</div>';engine=mount($('.labart'),labId,o.mat,feedback)}
+function labHint(k,o){return ({rotate:'横向拖动来旋转'+o.zh+'。',sink:'增加配重，观察下沉。',slide:'横向推动，松手观察滑行。',float:'向下压，再松开。',bounce:'提起后松手。',expand:'向外拖动，逐渐扩大。',compress:'向下压，观察形变。'})[k]||words[k].hint}
+function renderCollection(){const records=Object.values(data.records),faves=records.filter(r=>r.favorite),master=records.filter(r=>r.stage>0),set=filter==='fav'?faves:filter==='master'?master:records;app.innerHTML=head('PERSONAL COLLECTION','词汇收藏馆','<span class="stats">'+count()+' / '+total+' 已发现</span>')+'<div class="filters">'+[['all','全部发现',records],['fav','我的收藏',faves],['master','延迟回忆已验证',master]].map(([k,v,a])=>btn('filter:'+k,v+' '+a.length,'chip '+(filter===k?'on':''))).join('')+'</div>'+(set.length?cards(set.slice().reverse().map(r=>r.id),true):'<p class="empty">这里还没有词汇。'+(filter==='fav'?'在探索页点书签即可收藏。':'完成到期的回忆后，词汇会出现在这里。')+'</p>');thumbs()}
+const pairs={elastic:'rigid',stretch:'compress',shrink:'expand',bounce:'slide',melt:'freeze',attract:'repel',float:'sink',rough:'smooth',gather:'scatter',separate:'combine',conflict:'compromise'};
+function beginReview(){let list=Object.values(data.records).sort((a,b)=>(a.due<=Date.now()?0:1)-(b.due<=Date.now()?0:1)||a.due-b.due);let mode=reviewIndex%4,k=list[reviewIndex%list.length].id;
+ if(mode===1){let allowed=['elastic','stretch','compress','bounce','rotate','melt','freeze','expand','shrink'];k=list.find(r=>allowed.includes(r.id))?.id||'elastic'}
+ const wrong=pairs[k]||words[k].related[0];review={mode,k,wrong,done:false,revealed:false,order:reviewIndex%3===1?[k,wrong]:[wrong,k]}}
+function renderMemory(){if(!review)beginReview();let q=review,w=words[q.k],r=data.records[q.k],names=['看词回忆','动手回忆','辨认场景','辨析词义'];
+ let body=q.mode===0?'<div class="memoryword">'+w.word+'</div><p>在心里说出它的中文含义。</p>'+(q.revealed?'<div class="note">'+w.meaning+' · '+w.explanation+'</div>':btn('reveal','揭晓词义','primary')):
+ q.mode===1?'<div class="memoryword">'+w.word+'</div><p>按这个词的意思操作物体，再核对结果。</p><canvas class="reviewArt" tabindex="0" aria-label="操作回忆场景"></canvas>':
+ q.mode===2?'<p>观察场景的变化，选出表达这个含义的单词。</p><canvas class="reviewArt" aria-label="动态识别场景"></canvas>':'<h2>'+w.meaning+'</h2><p>'+w.explanation+'</p>';
+ let answers=q.done?'<div class="note">'+(q.ok?'回忆正确。':'再体验一次就好。')+' '+w.word+' 表示“'+w.meaning+'”。'+(q.mode===3?' '+words[q.wrong].word+' 表示“'+words[q.wrong].meaning+'”。':'')+'</div>'+btn('newreview','继续回忆 '+icon('arrow',15),'primary'):
+ q.mode===0?(q.revealed?btn('answer:yes','记得','primary')+btn('answer:no','还要再练','chip'):''):q.mode===1?btn('checkgesture','核对操作','primary'):q.order.map(k=>btn('answer:'+(k===q.k?'yes':'no'),words[k].word,'chip')).join('');
+ app.innerHTML=head('ACTIVE RECALL','记忆练习','<span class="stats">'+Object.values(data.records).filter(r=>r.due<=Date.now()).length+' 个到期</span>')+'<div class="filters">'+names.map((n,i)=>btn('mode:'+i,n,'chip '+(q.mode===i?'on':''))).join('')+'</div><section class="panel" style="margin-top:14px">'+body+'<div class="choices">'+answers+'</div></section><p class="muted" style="margin-top:14px">'+(r?.due>Date.now()?'当前为提前练习，达到复习间隔后的正确回忆才会推进掌握状态。':'按计划回忆，结果将用于安排下次复习。')+'</p>';
+ if(q.mode===1){engine=mount($('.reviewArt'),q.k,({elastic:'jelly',bounce:'metal',stretch:'jelly',rotate:'ice'})[q.k]||w.material)}
+ if(q.mode===2){const cv=$('.reviewArt'),c=cv.getContext('2d');cv.width=780;cv.height=390;const start=performance.now();function loop(now){let t=(now-start)/1000,p=(1-Math.cos(t*2))/2,s={...initial(q.k),time:t,p,dx:p,dy:p,angle:t,height:p*115,slide:p*90,a:p,b:p,choice:p>.5?1:0,broken:p>.8,elapsed:p};c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,780,390);c.setTransform(1.22,0,0,1.22,72,0);paint(c,q.k,s,q.k==='bounce'?'metal':w.material,true);reviewAnim=requestAnimationFrame(loop)}reviewAnim=requestAnimationFrame(loop)}}
+function render(){clean();header();({explore:renderExplore,lab:renderLab,memory:renderMemory,collection:renderCollection})[tab]();if(data.sessionOnly)toast('浏览器限制本地存储，本次记录只在当前页面有效。')}
+function answer(ok){if(review.done)return;review.done=true;review.ok=ok;recall(review.k,ok,review.mode);render()}
+function settings(){modal('体验设置','<p>操作反馈仅在互动时触发。</p><div class="filters">'+btn('setting:sound','音效 '+(data.settings.sound?'开':'关'),'chip')+btn('setting:haptic','触觉 '+(data.settings.haptic?'开':'关'),'chip')+'</div><p class="muted">触觉取决于设备支持。聚焦画布后可用方向键或空格操作；在画布外用方向键切换单词。</p>')}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-cmd]');if(!b)return;const [cmd,arg]=b.dataset.cmd.split(':');
+ switch(cmd){case 'tab':tab=arg;render();window.scrollTo(0,0);break;case 'close':dlg.close();break;case 'word':showWord(arg);break;case 'next':next();break;case 'back':{let k=history.pop()||sequence[(sequence.indexOf(id)+total-1)%total];showWord(k);history.pop();break}
+ case 'fav':toggle(id);render();toast(data.records[id].favorite?'已加入我的收藏':'已取消收藏');break;case 'speak':speak(words[id],toast);break;case 'reset':engine?.reset();toast('已恢复初始状态');break;
+ case 'detail':{let w=words[id];modal(w.word+' · '+w.meaning,'<p>'+w.explanation+'</p><p class="muted">'+w.pos+' &nbsp; /'+w.phonetic+'/</p><p lang="en">'+w.example.en+'</p><p>'+w.example.zh+'</p>'+btn('speak','听单词发音','chip','sound'));break}
+ case 'paths':modal('探索路径','<div class="pathlist">'+paths.map((p,i)=>btn('path:'+i,p.title+'<small>'+p.ids.map(k=>words[k].word).join(' → ')+'</small>')).join('')+'</div>');break;
+ case 'path':path=+arg;carry=null;showWord(paths[path].ids[0],true);break;case 'exitpath':path=null;carry=null;if(dlg.open)dlg.close();render();break;
+ case 'index':modal('全部词汇','<div class="filters">'+sequence.map(k=>btn('word:'+k,words[k].word+' · '+words[k].meaning,'chip')).join('')+'</div>');break;
+ case 'obj':labObj=+arg;labId=objects[labObj].acts[0];render();break;case 'action':labId=arg;render();break;case 'filter':filter=arg;render();break;
+ case 'mode':reviewIndex=+arg;review=null;render();break;case 'reveal':review.revealed=true;render();break;case 'answer':answer(arg==='yes');break;case 'checkgesture':{let s=engine.state;let correct=$('.reviewArt').dataset.action==='true'&&(review.k==='bounce'?engine.everHeight>15||s.height>15:review.k==='rotate'?Math.abs(s.angle)>.18:['elastic','stretch'].includes(review.k)?Math.abs(s.dx)>.12||engine.maxStretch>.15:s.p>.18);answer(correct);break}
+ case 'newreview':reviewIndex++;review=null;render();break;case 'settings':settings();break;case 'setting':data.settings[arg]=!data.settings[arg];save();settings();break}
+});
+document.addEventListener('keydown',e=>{if(tab!=='explore'||dlg.open||e.target.tagName==='CANVAS')return;if(['ArrowRight','ArrowDown','ArrowUp','ArrowLeft'].includes(e.key)){e.preventDefault();if(['ArrowRight','ArrowDown'].includes(e.key))next();else document.querySelector('[data-cmd="back"]').click()}});
+let scrollStamp=0,wheelSum=0;document.addEventListener('wheel',e=>{if(tab!=='explore'||dlg.open||innerWidth<=650||!e.target.closest('.hero')||e.ctrlKey)return;e.preventDefault();if(Date.now()-scrollStamp<650)return;wheelSum+=e.deltaY;if(Math.abs(wheelSum)<54)return;if(wheelSum>0)next();else document.querySelector('[data-cmd="back"]').click();scrollStamp=Date.now();wheelSum=0},{passive:false});
+let swipe;app.addEventListener('touchstart',e=>{swipe=tab==='explore'&&!e.target.closest('canvas,button')?[e.touches[0].clientX,e.touches[0].clientY]:null},{passive:true});app.addEventListener('touchend',e=>{if(!swipe)return;let t=e.changedTouches[0],dy=t.clientY-swipe[1];if(Math.abs(dy)>64&&Math.abs(dy)>Math.abs(t.clientX-swipe[0])*1.2){if(dy<0)next();else document.querySelector('[data-cmd="back"]').click()}swipe=null},{passive:true});
+discover(words[id]);render();
+
+return {};})();
+})();
+</script></body></html>
