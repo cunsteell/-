@@ -1,0 +1,19 @@
+name: Verify WordFlow public release
+on:
+  push:
+    branches: [wordflow-interactive-mvp]
+    paths: ['wordflow-2/**']
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Verify public HTML and cover photograph
+        run: |
+          set -eu
+          for path in index.html assets/cover.webp; do
+            curl --retry 3 -fsSL --max-time 20 "https://rawcdn.githack.com/$GITHUB_REPOSITORY/$GITHUB_SHA/wordflow-2/$path" -o /tmp/served
+            curl --retry 3 -fsSL --max-time 20 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_SHA/wordflow-2/$path" -o /tmp/source
+            cmp /tmp/source /tmp/served
+          done
