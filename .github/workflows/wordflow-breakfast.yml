@@ -1,0 +1,31 @@
+name: WordFlow breakfast public playthrough
+on:
+  push:
+    branches: [wordflow-interactive-mvp]
+    paths: ['wordflow-3/**']
+permissions:
+  contents: read
+jobs:
+  breakfast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run full public breakfast in Chromium
+        working-directory: wordflow-3
+        shell: bash
+        run: |
+          set -eu
+          mkdir -p qa
+          npm install --silent --prefix "$RUNNER_TEMP/wf" playwright-core@1.56.1
+          export PLAYWRIGHT_CORE="$RUNNER_TEMP/wf/node_modules/playwright-core"
+          export BROWSER_PATH="$(command -v google-chrome)"
+          export SITE_URL="https://rawcdn.githack.com/$GITHUB_REPOSITORY/$GITHUB_SHA/wordflow-3/index.html"
+          curl -fsSL --retry 3 "$SITE_URL" -o /tmp/public.html
+          cmp /tmp/public.html index.html
+          node tools/story.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: breakfast-browser-evidence
+          path: wordflow-3/qa/
